@@ -196,5 +196,25 @@
     "width": 360,
     "height": 452,
     "alt": "Right-click on a file in the Files tree: Open, Open to the Side, Add to Claude Chat, Show Changes, Reveal in Finder, Copy Path, Rename, Move to Trash"
+  },
+  "payoff-1": {
+    "width": 1200,
+    "height": 760,
+    "alt": "fuxx with three workspaces, api, web and docs, each with Claude working beside its terminal"
+  },
+  "payoff-2": {
+    "width": 1200,
+    "height": 760,
+    "alt": "The web workspace’s row turns pink: Claude wants to run npm test, with an Open button, while api stays in front"
+  },
+  "payoff-3": {
+    "width": 1200,
+    "height": 760,
+    "alt": "After ⇧⌘U, web’s Claude tab is in front with its permission card: Allow or Deny"
+  },
+  "payoff-4": {
+    "width": 1200,
+    "height": 760,
+    "alt": "Allowed: web’s Claude runs the tests and all three workspaces are working again"
   }
 }

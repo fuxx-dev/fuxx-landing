@@ -19,3 +19,6 @@
 .foot__links a:hover { color: var(--fg); }
 /* Phones: the links wrap under the line and start on its left edge, not hang off the right. */
 @media (max-width: 640px) { .foot__links { margin-left: 0; width: 100%; } }
+.close__or { margin-top: var(--space-6); font-size: var(--step--1); color: var(--dim); }
+.close__install { margin-top: var(--space-3); }
+.close__or + .close__steps { margin-top: var(--space-3); }

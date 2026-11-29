@@ -1,6 +1,7 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { DownloadButton } from '../components/DownloadButton'
 import { StarButton } from '../components/StarButton'
+import { InstallLine } from '../components/InstallLine'
 import { canUseWebGL } from '../lib/webgl'
 import { isNarrow, prefersReducedMotion, shouldRender } from '../lib/motion'
 import { loadHeroScene } from '../hero/load'
@@ -185,6 +186,7 @@ export function Hero() {
           <DownloadButton showMeta magnetic />
           <StarButton magnetic />
         </div>
+        <InstallLine className="hero__install" />
       </div>
     </section>
   )

@@ -1,0 +1,7 @@
+.install-line {
+  display: inline-flex; align-items: center; gap: 10px; max-width: 100%;
+  padding: 8px 8px 8px 14px; border-radius: 10px; background: #0a0e11; border: 1px solid var(--line-strong);
+  font: 13px/1.4 var(--mono);
+}
+.install-line__prompt { color: var(--green); flex: none; }
+.install-line__cmd { color: var(--fg); white-space: nowrap; overflow-x: auto; min-width: 0; scrollbar-width: none; }

@@ -2,6 +2,7 @@ import { createFileRoute } from '@tanstack/react-router'
 import { Header } from '../components/Header'
 import { MotionRoot } from '../components/MotionRoot'
 import { Hero } from '../sections/Hero'
+import { Payoff } from '../sections/Payoff'
 import { Pain } from '../sections/Pain'
 import { Story } from '../sections/Story'
 import { Grid } from '../sections/Grid'
@@ -16,6 +17,7 @@ function Landing() {
       <Header />
       <main>
         <Hero />
+        <Payoff />
         <Pain />
         <Story />
         <Grid />

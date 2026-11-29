@@ -3,6 +3,7 @@ import { DownloadButton } from '../components/DownloadButton'
 import { REPO_URL, StarButton } from '../components/StarButton'
 import { Icon, type IconName } from '../components/Icon'
 import { LogoMark } from '../components/LogoMark'
+import { InstallLine } from '../components/InstallLine'
 import { gsap, useGSAP } from '../lib/gsap'
 import { prefersReducedMotion } from '../lib/motion'
 import { useRevealTitles } from '../lib/reveal'
@@ -41,6 +42,9 @@ export function Close() {
           <DownloadButton showMeta magnetic />
           <StarButton />
         </div>
+        <p className="close__or">Or in Terminal, no “Open Anyway” needed:</p>
+        <InstallLine className="close__install" />
+        <p className="close__or">By hand, from the zip:</p>
         <ol className="close__steps">
           <Step n={1} icon="archive">Unzip it and drag <b>fuxx.app</b> into Applications.</Step>
           <Step n={2} icon="mousePointerClick">Open it once. macOS blocks it the first time; that’s expected, it isn’t signed with an Apple Developer ID yet.</Step>

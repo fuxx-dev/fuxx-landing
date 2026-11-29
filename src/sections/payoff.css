@@ -1,0 +1,33 @@
+.payoff { padding: var(--space-section) 0 0; }
+.payoff__title { font-size: var(--step-3); letter-spacing: -0.02em; line-height: 1.15; }
+.payoff__lede { margin-top: var(--space-3); color: var(--dim); max-width: 52ch; }
+
+/* The frames stack in one window-sized box; the timeline fades them over each other. */
+.payoff__stage { position: relative; margin-top: var(--space-6); display: grid; }
+.payoff__frame { grid-area: 1 / 1; margin: 0; }
+.payoff__frame img {
+  display: block; width: 100%; height: auto; border-radius: 12px;
+  border: 1px solid var(--line-strong); box-shadow: 0 30px 80px -30px rgba(0, 0, 0, 0.7);
+}
+.payoff__caption { margin-top: var(--space-3); display: flex; align-items: center; gap: 10px; font-weight: 600; }
+.payoff__step {
+  display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 50%;
+  font: 600 12px/1 var(--mono); color: #031208; background: var(--green);
+}
+
+/* A macOS-style banner, drawn by the page (the real one comes from macOS, outside the window). */
+.payoff__banner {
+  position: absolute; top: 14px; right: 14px; width: min(320px, 70%);
+  display: grid; gap: 2px; padding: 10px 14px; border-radius: 14px;
+  background: rgba(40, 42, 54, 0.92); border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5); backdrop-filter: blur(12px);
+  font-size: 13px; line-height: 1.35; visibility: hidden;
+}
+.payoff__banner-app { font-size: 11px; color: var(--faint); text-transform: uppercase; letter-spacing: 0.06em; }
+.payoff__banner-title { font-weight: 700; color: var(--fg); }
+.payoff__banner-body { color: var(--dim); }
+
+/* Reduced motion (or before the script runs, nothing moves): the four frames as a still strip. */
+.payoff--still .payoff__stage { grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: var(--space-5); }
+.payoff--still .payoff__frame { grid-area: auto; visibility: visible !important; opacity: 1 !important; }
+.payoff--still .payoff__banner { display: none; }

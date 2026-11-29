@@ -52,3 +52,4 @@
   .hero__br { display: none; }
   .hero__fallback { left: 50%; top: 19%; width: 52vw; }
 }
+.hero__install { margin-top: var(--space-4); }
