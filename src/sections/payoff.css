@@ -5,6 +5,8 @@
 /* The frames stack in one window-sized box; the timeline fades them over each other. */
 .payoff__stage { position: relative; margin-top: var(--space-6); display: grid; }
 .payoff__frame { grid-area: 1 / 1; margin: 0; }
+/* Until the timeline runs (or with no script), only the first frame and its caption show. */
+.payoff__frame:not(:first-child) { visibility: hidden; }
 .payoff__frame img {
   display: block; width: 100%; height: auto; border-radius: 12px;
   border: 1px solid var(--line-strong); box-shadow: 0 30px 80px -30px rgba(0, 0, 0, 0.7);
@@ -27,7 +29,7 @@
 .payoff__banner-title { font-weight: 700; color: var(--fg); }
 .payoff__banner-body { color: var(--dim); }
 
-/* Reduced motion (or before the script runs, nothing moves): the four frames as a still strip. */
+/* Reduced motion: the four frames as a still strip. */
 .payoff--still .payoff__stage { grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: var(--space-5); }
 .payoff--still .payoff__frame { grid-area: auto; visibility: visible !important; opacity: 1 !important; }
 .payoff--still .payoff__banner { display: none; }
