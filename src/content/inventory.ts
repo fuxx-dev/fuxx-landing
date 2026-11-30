@@ -1,4 +1,4 @@
-// Every user-facing capability of fuxx v0.13.12 (the spec's inventory, one entry each; sources: fuxx-cli's progress log
+// Every user-facing capability of fuxx v0.13.13 (the spec's inventory, one entry each; sources: fuxx-cli's progress log
 // and note 93's "Chores after M11ar").
 // The page may claim nothing beyond this list; tests/coverage.test.ts checks every entry is shown.
 export type Group = 'A' | 'B' | 'C' | 'D' | 'E' | 'F' | 'G' | 'H' | 'I' | 'J' | 'K' | 'L'
@@ -20,7 +20,7 @@ export const inventory: Capability[] = [
   { id: 'b-chat', group: 'B', text: 'The conversation as a chat: streamed Markdown, tool rows that open in detail, a live todo list.' },
   { id: 'b-permissions', group: 'B', text: 'Permission requests come as a short card: what Claude wants to do, the command folded when long, then Allow, Always allow or Deny. Stop and Force stop when it goes sideways.' },
   { id: 'b-top-bar', group: 'B', text: 'Cost per turn and a live context meter behind a clock in the box, a warning dot past 80%.' },
-  { id: 'b-agent-box', group: 'B', text: 'Folder and branch chips, a model menu with effort levels, and the permission mode, all in the box you type in. The folder picker leads with each folder’s name, ⌘1–⌘8 for recent ones; the branch chip follows a git switch made anywhere.' },
+  { id: 'b-agent-box', group: 'B', text: 'Folder and branch chips, a model menu with effort levels, and the permission mode, all in the box you type in. The folder picker leads with each folder’s name, ⌘1–⌘8 for recent ones; the branch chip follows a git switch made anywhere. Text between backticks turns into a pill as you type.' },
   { id: 'b-attach-commands', group: 'B', text: '+ attaches files and images, / runs commands and skills, @ mentions files and subagents.' },
   { id: 'b-image-pills', group: 'B', text: 'Pasted images become “Image #1” pills, with a viewer.' },
   { id: 'b-file-pills', group: 'B', text: 'Drag a file from the Files tree or Finder into the chat and it becomes a pill in your message. Click a pill to open the file.' },
@@ -32,7 +32,7 @@ export const inventory: Capability[] = [
   { id: 'b-history', group: 'B', text: '↑ and ↓ in the box bring back what you sent: this tab’s prompts, then the folder’s.', keys: '↑ / ↓' },
   { id: 'b-latest-prompt', group: 'B', text: 'Your latest message floats over the chat while it’s scrolled away. Click it to jump back.' },
   { id: 'b-take-back', group: 'B', text: '× takes back a message Claude hasn’t read yet.' },
-  { id: 'b-plan-card', group: 'B', text: 'Plan Mode you can read: Claude’s plan arrives as a compact card, rendered and folded when long, its file one click away. Approve with edits accepted, approve into Auto mode, approve asking per edit, or keep planning with a note. Scroll away and a slim pill keeps Approve over the box; once answered, the plan folds to one line.', keys: '⏎' },
+  { id: 'b-plan-card', group: 'B', text: 'Plan Mode you can read: Claude’s plan arrives as a compact card, rendered and folded when long, its file one click away. Approve with edits accepted, approve into Auto mode, approve asking per edit, or keep planning with a note. Scroll away and a slim pill keeps Approve over the box; once answered, the plan is one line, and Show plan opens its file in Preview.', keys: '⏎' },
   { id: 'b-plan-progress', group: 'B', text: 'A ☰ 4/6 tab follows the plan: each task done (with its commit), being built, or next; once all are done it’s just a green ☰. It ticks a task off by the files its commits touched, even a closing one that only runs things, so the messages needn’t say “Task 3”. The task being built is the one whose files are changing.' },
   { id: 'b-code-copy', group: 'B', text: 'Every code block in the chat has a copy button.' },
   { id: 'b-paste', group: 'B', text: '⌘V never stays silent: files copied in Finder paste as pills, TIFF and BMP become PNG, and what fuxx can’t take, it says.', keys: '⌘V' },
@@ -66,7 +66,7 @@ export const inventory: Capability[] = [
   // F. Browser
   { id: 'f-browser-tabs', group: 'F', text: 'Web pages as tabs next to your terminals. Click :3000 in the status bar to open your dev server.', keys: '⇧⌘B' },
   { id: 'f-agent-browser', group: 'F', text: 'Agents drive it too: fuxx browser open | click | fill | snapshot, or the MCP tools.' },
-  { id: 'f-links', group: 'F', text: 'Links open where you choose: a split on the right (the default), a tab in the same pane, or your default browser. Paths in terminal output open the file at that line.' },
+  { id: 'f-links', group: 'F', text: 'Links open where you choose: a split on the right (the default), a tab in the same pane, or your default browser. Paths in terminal output open the file at that line, and a link in the chat drags out to any other app.' },
   { id: 'f-auto-open', group: 'F', text: 'When npm run dev or Vite opens a browser, the page lands in fuxx like a clicked link, and your focus stays put. So does a local .html page a program opens.' },
   // G. SSH & persistent sessions
   { id: 'g-ssh', group: 'G', text: 'Pick a host from ~/.ssh/config. It runs your own ssh, reconnects, and can keep it alive in tmux on the host.', keys: '⇧⌘S' },
@@ -80,7 +80,7 @@ export const inventory: Capability[] = [
   { id: 'h-sounds', group: 'H', text: 'Key sounds for Enter and Ctrl+C, plus a banner sound. Click-clack.' },
   { id: 'h-themes', group: 'H', text: 'Catppuccin, Dracula, Gruvbox, TokyoNight and more, with a live preview. Light themes look good too.' },
   // K. Agent activity
-  { id: 'k-tracks', group: 'K', text: 'A busy step draws as tracks: an icon tile per call per file (read, search, edit, command, test) under phase bands (Looking around, Ran, Changing, Checking), a summary like “edited · +2 −1”. Hover a column to name it.' },
+  { id: 'k-tracks', group: 'K', text: 'A busy step draws as tracks: an icon tile per call per file (read, search, edit, command, test) under phase bands (Looking around, Ran, Changing, Checking), a summary like “edited · +2 −1”. Hover a column to name it. Once the step is done, it folds to its one-line header until you open it.' },
   { id: 'k-rows', group: 'K', text: 'Smaller steps read as plain rows: the agent’s own words, the command as a dim trace, and chips like “2 passed” or “build failed · E0425”.' },
   { id: 'k-checks', group: 'K', text: 'Honest checks: cargo, pytest, jest, vitest and go test are read from their output, so a failing cargo test | tail is never green.' },
   { id: 'k-planned', group: 'K', text: 'A failure the agent planned (“red first”) says “red, as planned”. A real one stays under its step until the same check passes.' },
@@ -98,7 +98,7 @@ export const inventory: Capability[] = [
   // J. Settings, plugins, onboarding, updates
   { id: 'j-preferences', group: 'J', text: 'Preferences open as a panel over the window.', keys: '⌘,' },
   { id: 'j-help', group: 'J', text: 'A Help menu, and every shortcut one key away.', keys: '⌘/' },
-  { id: 'j-welcome', group: 'J', text: 'A welcome screen on first run: pick a folder, start an agent.' },
+  { id: 'j-welcome', group: 'J', text: 'A welcome screen on first run: pick a project folder, start an agent, or copy the command that installs one you don’t have yet.' },
   { id: 'j-updates', group: 'J', text: 'Updates itself: one click on Update Available.' },
   { id: 'j-plugins', group: 'J', text: 'Plugins from a GitHub link: share themes or bring zsh helper programs.' },
   { id: 'j-plugin-settings', group: 'J', text: 'Plugins can declare their own settings: switches and numbers in Settings → Plugins.' },
