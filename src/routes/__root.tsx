@@ -4,9 +4,25 @@ import css from '../styles/global.css?url'
 import { INTRO_PENDING_SCRIPT } from '../lib/intro-pending'
 
 const SITE = 'https://fuxx.fitzfitz.site'
-const TITLE = 'fuxx — Your not-so-friendly neighborhood CLI'
+// The search title and description (docs/superpowers/specs/2026-12-01-seo-design.md); the page's own
+// tagline stays in the hero. Every claim here is in content/inventory.ts.
+const TITLE = 'fuxx — a GPU terminal for AI coding agents on macOS'
 const DESCRIPTION =
-  'A native, GPU-fast terminal for people who run AI coding agents and refuse to babysit them.'
+  'A native, GPU-fast macOS terminal for running Claude Code, agy, Codex and other AI coding agents side by side. It tells you which one needs you.'
+
+/** schema.org data that marks the page as a macOS app for search results. */
+const SOFTWARE_APPLICATION = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: 'fuxx',
+  description: DESCRIPTION,
+  url: SITE,
+  image: `${SITE}/og.png`,
+  operatingSystem: 'macOS',
+  applicationCategory: 'DeveloperApplication',
+  downloadUrl: `${SITE}/install`,
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+}
 
 export const Route = createRootRoute({
   head: () => ({
@@ -31,6 +47,7 @@ export const Route = createRootRoute({
       { rel: 'icon', href: '/favicon.svg', type: 'image/svg+xml' },
       { rel: 'canonical', href: SITE },
     ],
+    scripts: [{ type: 'application/ld+json', children: JSON.stringify(SOFTWARE_APPLICATION) }],
   }),
   component: () => (
     <RootDocument>

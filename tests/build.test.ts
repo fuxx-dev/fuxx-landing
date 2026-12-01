@@ -66,3 +66,30 @@ test('nothing in the prerendered page starts hidden (effects hide things only af
   expect(html).not.toMatch(/style="[^"]*opacity:\s*0[;"]/)
   expect(html).not.toMatch(/style="[^"]*visibility:\s*hidden/)
 })
+
+const SEO_TITLE = 'fuxx — a GPU terminal for AI coding agents on macOS'
+const SEO_DESCRIPTION =
+  'A native, GPU-fast macOS terminal for running Claude Code, agy, Codex and other AI coding agents side by side. It tells you which one needs you.'
+
+test('the search title and description carry the searched-for terms', () => {
+  expect(html).toContain(`<title>${SEO_TITLE}</title>`)
+  expect(html).toContain(`<meta property="og:title" content="${SEO_TITLE}"/>`)
+  expect(html).toContain(`<meta name="twitter:title" content="${SEO_TITLE}"/>`)
+  expect(html).toContain(`<meta name="description" content="${SEO_DESCRIPTION}"/>`)
+  expect(html).toContain(`<meta property="og:description" content="${SEO_DESCRIPTION}"/>`)
+  expect(html).toContain(`<meta name="twitter:description" content="${SEO_DESCRIPTION}"/>`)
+})
+
+test('the page carries SoftwareApplication JSON-LD', () => {
+  const m = html.match(/<script type="application\/ld\+json"[^>]*>(.*?)<\/script>/s)
+  expect(m).not.toBeNull()
+  const data = JSON.parse(m![1])
+  expect(data['@type']).toBe('SoftwareApplication')
+  expect(data.operatingSystem).toBe('macOS')
+  expect(data.url).toBe('https://fuxx.fitzfitz.site')
+})
+
+test('robots.txt names the sitemap and sitemap.xml lists the site', () => {
+  expect(readFileSync('dist/client/robots.txt', 'utf8')).toContain('Sitemap: https://fuxx.fitzfitz.site/sitemap.xml')
+  expect(readFileSync('dist/client/sitemap.xml', 'utf8')).toContain('<loc>https://fuxx.fitzfitz.site/</loc>')
+})
