@@ -1,0 +1,50 @@
+// The questions people ask an AI chat or a search box about running coding agents, answered only with what
+// content/inventory.ts says (each answer names the entries it rests on; tests/faq.test.ts checks them). Shown in the
+// FAQ section, sent as schema.org FAQPage data, and listed in /llms.txt.
+import { INSTALL_COMMAND } from '../lib/install'
+
+export type Faq = { q: string; a: string; code?: string; rests: string[] }
+
+export const faq: Faq[] = [
+  {
+    q: 'What is fuxx?',
+    a: 'fuxx is a native, GPU-fast macOS terminal for running AI coding agents like Claude Code, agy, Codex and opencode side by side. Every terminal and agent tab shows whether it is working, waiting for you, done or idle, so you always know which one needs you.',
+    rests: ['h-gpu-terminal', 'b-providers', 'a-live-status'],
+  },
+  {
+    q: 'Which AI coding agents does fuxx work with?',
+    a: 'Claude Code and agy run in chat tabs, with permission cards, question cards, subagents and a live todo list. Presets start claude, agy, opencode, codex or your own command, and any other agent’s CLI runs in a terminal tab.',
+    rests: ['b-providers', 'b-chat', 'b-permissions', 'b-subagents'],
+  },
+  {
+    q: 'How do I run several Claude Code sessions at once on a Mac?',
+    a: 'Give each one its own workspace, tab or split pane (⌘D). The sidebar shows every session’s status, native macOS banners tell you when one finishes or asks something, and ⇧⌘U jumps to whoever has waited longest for you.',
+    rests: ['c-splits', 'c-sidebar', 'a-live-status', 'a-native-banners', 'a-wait-jump'],
+  },
+  {
+    q: 'Can I answer an agent’s questions without hunting for its tab?',
+    a: 'Yes. Questions and permission requests come as cards. A waiting question also shows in the sidebar with an Open button, and ⇧⌘A takes you to the oldest one from any tab.',
+    rests: ['a-question-card', 'a-question-anywhere', 'b-permissions'],
+  },
+  {
+    q: 'Does fuxx edit my code?',
+    a: 'No. File tabs are read-only: syntax colours, diffs as review cards, and live changes that say whether Claude, agy or you changed a line. Select lines and ⌘↵ sends them to the agent.',
+    rests: ['e-viewer', 'e-diff-cards', 'e-live-changes', 'e-ask'],
+  },
+  {
+    q: 'Can my agents control fuxx?',
+    a: 'Yes. The fuxx command (ls, new, wait, question, answer, events and more) and fuxx mcp let agents drive fuxx, and fuxx browser open, click, fill and snapshot drive its browser tabs.',
+    rests: ['i-cli', 'i-mcp', 'f-agent-browser'],
+  },
+  {
+    q: 'Does fuxx work over SSH?',
+    a: 'Yes. Pick a host from ~/.ssh/config: fuxx runs your own ssh, reconnects, and can keep the session alive in tmux on the host. You can also opt in to keep sessions running after you quit fuxx.',
+    rests: ['g-ssh', 'g-persistent'],
+  },
+  {
+    q: 'How do I install fuxx, and what does it cost?',
+    a: 'fuxx is free and runs on macOS. Install it with one line in your terminal; after that it updates itself with one click.',
+    code: INSTALL_COMMAND,
+    rests: ['j-updates'],
+  },
+]

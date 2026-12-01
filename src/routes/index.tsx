@@ -7,6 +7,7 @@ import { Pain } from '../sections/Pain'
 import { Story } from '../sections/Story'
 import { Grid } from '../sections/Grid'
 import { Plugins } from '../sections/Plugins'
+import { Faq } from '../sections/Faq'
 import { Close, Footer } from '../sections/Close'
 
 export const Route = createFileRoute('/')({ component: Landing })
@@ -22,6 +23,7 @@ function Landing() {
         <Story />
         <Grid />
         <Plugins />
+        <Faq />
         <Close />
       </main>
       <Footer />

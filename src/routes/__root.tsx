@@ -2,13 +2,8 @@ import type { ReactNode } from 'react'
 import { Outlet, createRootRoute, HeadContent, Scripts } from '@tanstack/react-router'
 import css from '../styles/global.css?url'
 import { INTRO_PENDING_SCRIPT } from '../lib/intro-pending'
-
-const SITE = 'https://fuxx.fitzfitz.site'
-// The search title and description (docs/superpowers/specs/2026-12-01-seo-design.md); the page's own
-// tagline stays in the hero. Every claim here is in content/inventory.ts.
-const TITLE = 'fuxx — a GPU terminal for AI coding agents on macOS'
-const DESCRIPTION =
-  'A native, GPU-fast macOS terminal for running Claude Code, agy, Codex and other AI coding agents side by side. It tells you which one needs you.'
+import { DESCRIPTION, SITE, TITLE } from '../content/site'
+import { faqPage } from '../lib/faq-schema'
 
 /** schema.org data that marks the page as a macOS app for search results. */
 const SOFTWARE_APPLICATION = {
@@ -47,7 +42,10 @@ export const Route = createRootRoute({
       { rel: 'icon', href: '/favicon.svg', type: 'image/svg+xml' },
       { rel: 'canonical', href: SITE },
     ],
-    scripts: [{ type: 'application/ld+json', children: JSON.stringify(SOFTWARE_APPLICATION) }],
+    scripts: [
+      { type: 'application/ld+json', children: JSON.stringify(SOFTWARE_APPLICATION) },
+      { type: 'application/ld+json', children: JSON.stringify(faqPage()) },
+    ],
   }),
   component: () => (
     <RootDocument>

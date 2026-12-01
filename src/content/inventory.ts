@@ -105,3 +105,19 @@ export const inventory: Capability[] = [
 ]
 
 export const byId = new Map(inventory.map((c) => [c.id, c]))
+
+/** Each group's name, as /llms.txt heads it. */
+export const groupNames: Record<Group, string> = {
+  A: 'Agent awareness',
+  B: 'Agent tabs & chat',
+  C: 'Workspaces, panes, tabs, sidebar',
+  D: 'Repo',
+  E: 'Code & Markdown viewers',
+  F: 'Browser',
+  G: 'SSH & persistent sessions',
+  H: 'Terminal niceties',
+  I: 'Scripting',
+  J: 'Settings, plugins, onboarding, updates',
+  K: 'Agent activity',
+  L: 'Subagents',
+}
