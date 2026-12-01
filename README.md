@@ -1,7 +1,9 @@
-# fuxx-landing
+<h1 align="center">fuxx-landing</h1>
 
-The landing site for [fuxx](https://github.com/fitzfitz/fuxx-cli), the terminal for people who run AI coding agents.
-Live at <https://fuxx.fitzfitz.site>.
+<p align="center">
+  The landing site for <a href="https://github.com/fitzfitz/fuxx-cli">fuxx</a>, the terminal for people who run AI coding agents.<br>
+  <a href="https://fuxx.fitzfitz.site"><strong>fuxx.fitzfitz.site</strong></a>
+</p>
 
 TanStack Start (React) on Vite 8 with the Cloudflare Vite plugin: the page is prerendered to static HTML and served
 from a Cloudflare Worker. GSAP drives the scroll choreography; the hero is a lazily loaded three.js scene with a
