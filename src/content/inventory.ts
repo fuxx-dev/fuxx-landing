@@ -1,4 +1,4 @@
-// Every user-facing capability of fuxx v0.13.14 (the spec's inventory, one entry each; sources: fuxx-cli's progress log
+// Every user-facing capability of fuxx v0.13.15 (the spec's inventory, one entry each; sources: fuxx-cli's progress log
 // and note 93's "Chores after M11ar").
 // The page may claim nothing beyond this list; tests/coverage.test.ts checks every entry is shown.
 export type Group = 'A' | 'B' | 'C' | 'D' | 'E' | 'F' | 'G' | 'H' | 'I' | 'J' | 'K' | 'L'
@@ -81,7 +81,7 @@ export const inventory: Capability[] = [
   { id: 'h-themes', group: 'H', text: 'Catppuccin, Dracula, Gruvbox, TokyoNight and more, with a live preview. Light themes look good too.' },
   // K. Agent activity
   { id: 'k-tracks', group: 'K', text: 'A busy step draws as tracks: an icon tile per call per file (read, search, edit, command, test) under phase bands (Looking around, Ran, Changing, Checking), a summary like “edited · +2 −1”. Hover a column to name it. Once the step is done, it folds to its one-line header until you open it.' },
-  { id: 'k-rows', group: 'K', text: 'Smaller steps read as plain rows: the agent’s own words, the command as a dim trace, and chips like “2 passed” or “build failed · E0425”. Once done, a run of them folds to one line (“2 actions · 1 subagent”) until you open it.' },
+  { id: 'k-rows', group: 'K', text: 'Smaller steps read as plain rows: the agent’s own words, the command as a dim trace, and chips like “2 passed” or “build failed · E0425”. Once done, a run of them folds to one line (“2 actions · 1 subagent”) until you open it. A whole turn folds too: one line, “Worked for 5m 41s · 9 steps”, over the agent’s last message, and while it works, “Working for 2m · 4 steps” over the step it is on.' },
   { id: 'k-checks', group: 'K', text: 'Honest checks: cargo, pytest, jest, vitest and go test are read from their output, so a failing cargo test | tail is never green.' },
   { id: 'k-planned', group: 'K', text: 'A failure the agent planned (“red first”) says “red, as planned”. A real one stays under its step until the same check passes.' },
   { id: 'k-ledger', group: 'K', text: 'The turn so far, in one row over the box: “Cultivating… · Running tests 0:14”, with “4 changed” and the checks as chips on its right. Click one for the files by folder, A/M/D, +/− and diffs (any outside the project apart, uncounted), or the checks.' },
