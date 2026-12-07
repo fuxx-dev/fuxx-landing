@@ -21,6 +21,14 @@ export const chapters: Chapter[] = [
     visual: { shots: ['agent-waiting', 'question', 'question-agy'] },
   },
   {
+    id: 'every-agent',
+    icon: 'layoutGrid',
+    title: 'Every agent, one way',
+    lede: 'Claude Code, agy, Codex, opencode and Gemini side by side, with the same commands, your accounts, and the sessions fuxx started in one place. A tab that’s done goes quiet and sends nothing.',
+    capabilities: ['b-providers', 'b-shared-commands', 'b-accounts', 'b-sessions', 'b-idle'],
+    visual: { shots: ['shared-commands', 'idle', 'accounts', 'sessions'] },
+  },
+  {
     id: 'activity',
     icon: 'activity',
     title: 'Shows its work',
@@ -40,8 +48,8 @@ export const chapters: Chapter[] = [
     id: 'agent-tabs',
     icon: 'messagesSquare',
     title: 'Agent tabs with an undo',
-    lede: 'Claude Code and agy as a proper chat. Click a permission, rewind the prompt you regret, fork one to try it another way.',
-    capabilities: ['b-providers', 'b-chat', 'b-permissions', 'b-rewind', 'b-fork', 'b-usage'],
+    lede: 'Your agents as a proper chat. Click a permission, rewind the prompt you regret, fork one to try it another way.',
+    capabilities: ['b-chat', 'b-permissions', 'b-rewind', 'b-fork', 'b-usage'],
     visual: { shots: ['agent-chat', 'agent-permission', 'rewind', 'fork', 'usage'] },
   },
   {
@@ -56,8 +64,8 @@ export const chapters: Chapter[] = [
     id: 'workspaces',
     icon: 'layoutPanelLeft',
     title: 'Workspaces, panes, tabs',
-    lede: 'Split it how you like. Terminals, agents, files and web pages share one window, and it all comes back after a restart.',
-    capabilities: ['c-splits', 'c-tab-bars', 'c-new-tab', 'c-drag', 'c-sidebar', 'c-palette', 'c-restore'],
+    lede: 'Split it how you like. Terminals, agents, files and web pages share one window, and you can drag any of them anywhere.',
+    capabilities: ['c-splits', 'c-tab-bars', 'c-drag', 'c-sidebar', 'c-palette'],
     visual: { shots: ['window-split', 'new-tab-menu', 'palette'] },
   },
   {

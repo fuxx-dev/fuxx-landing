@@ -1,4 +1,24 @@
 {
+  "shared-commands": {
+    "width": 720,
+    "height": 640,
+    "alt": "The / menu in a Claude tab: a fuxx section with /model, /effort, /usage, /plan, /mode, /new, /clear and /compact above Claude’s own commands"
+  },
+  "idle": {
+    "width": 720,
+    "height": 450,
+    "alt": "A quiet Claude tab reading Idle, in the tab and on its sidebar row"
+  },
+  "accounts": {
+    "width": 720,
+    "height": 463,
+    "alt": "Settings → Agents → Accounts: Claude’s System login and an added Work account with Log in, Rename and Remove, and Add account for a Claude subscription or Anthropic Console"
+  },
+  "sessions": {
+    "width": 720,
+    "height": 463,
+    "alt": "Settings → Agents: the sessions fuxx’s Claude tabs started, each with Resume and Delete"
+  },
   "agent-waiting": {
     "width": 720,
     "height": 450,
@@ -51,11 +71,6 @@
     "width": 640,
     "height": 487,
     "alt": "The live usage popover: percent used and when each limit resets"
-  },
-  "chat-select": {
-    "width": 360,
-    "height": 120,
-    "alt": "A reply in an agent tab with its heading and part of a sentence selected, ready to copy"
   },
   "palette": {
     "width": 720,
@@ -112,16 +127,6 @@
     "height": 180,
     "alt": "Command blocks: a slim bar beside every command, red when it failed"
   },
-  "preferences": {
-    "width": 360,
-    "height": 232,
-    "alt": "Preferences open on Appearance"
-  },
-  "welcome": {
-    "width": 360,
-    "height": 225,
-    "alt": "The welcome screen on first run"
-  },
   "update": {
     "width": 360,
     "height": 199,
@@ -135,7 +140,7 @@
   "steps": {
     "width": 720,
     "height": 254,
-    "alt": "Smaller steps as plain rows: “Run the CLI tests” with its cargo test command dimmed and a “2 passed” chip, then an edit and a read"
+    "alt": "Smaller steps as plain rows under one folded “Working for 0s · 2 steps” line: an edit with its +41 −0 and a read"
   },
   "ledger": {
     "width": 720,
@@ -191,11 +196,6 @@
     "width": 360,
     "height": 107,
     "alt": "The agent box holding Claude’s suggested next message in grey italic, with a Tab hint, above the model menu"
-  },
-  "files-menu": {
-    "width": 360,
-    "height": 452,
-    "alt": "Right-click on a file in the Files tree: Open, Open to the Side, Add to Claude Chat, Show Changes, Reveal in Finder, Copy Path, Rename, Move to Trash"
   },
   "payoff-1": {
     "width": 1200,

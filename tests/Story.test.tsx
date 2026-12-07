@@ -7,6 +7,7 @@ import { Story } from '../src/sections/Story'
 
 const TITLES = [
   'Knows your agents',
+  'Every agent, one way',
   'Shows its work',
   'Subagents, out in the open',
   'Agent tabs with an undo',
@@ -18,7 +19,7 @@ const TITLES = [
 
 afterEach(() => { setMatchMedia(() => false); vi.restoreAllMocks() })
 
-test('eight chapters, in order', () => {
+test('nine chapters, in order', () => {
   render(<Story />)
   const heads = screen.getAllByRole('heading', { level: 3 }).map((h) => h.textContent)
   expect(heads).toEqual(TITLES)

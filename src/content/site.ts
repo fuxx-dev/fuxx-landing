@@ -3,4 +3,4 @@
 export const SITE = 'https://fuxx.fitzfitz.site'
 export const TITLE = 'fuxx — a GPU terminal for AI coding agents on macOS'
 export const DESCRIPTION =
-  'A native, GPU-fast macOS terminal for running Claude Code, agy, Codex and other AI coding agents side by side. It tells you which one needs you.'
+  'A native, GPU-fast macOS terminal for running Claude Code, Codex, Gemini CLI, opencode, agy and other AI coding agents side by side. It tells you which one needs you.'

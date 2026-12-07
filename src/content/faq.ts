@@ -8,18 +8,23 @@ export type Faq = { q: string; a: string; code?: string; rests: string[] }
 export const faq: Faq[] = [
   {
     q: 'What is fuxx?',
-    a: 'fuxx is a native, GPU-fast macOS terminal for running AI coding agents like Claude Code, agy, Codex and opencode side by side. Every terminal and agent tab shows whether it is working, waiting for you, done or idle, so you always know which one needs you.',
+    a: 'fuxx is a native, GPU-fast macOS terminal for running AI coding agents like Claude Code, Codex, Gemini CLI, opencode and agy side by side. Every terminal and agent tab shows whether it is working, waiting for you, done or idle, so you always know which one needs you.',
     rests: ['h-gpu-terminal', 'b-providers', 'a-live-status'],
   },
   {
     q: 'Which AI coding agents does fuxx work with?',
-    a: 'Claude Code and agy run in chat tabs, with permission cards, question cards, subagents and a live todo list. Presets start claude, agy, opencode, codex or your own command, and any other agent’s CLI runs in a terminal tab.',
-    rests: ['b-providers', 'b-chat', 'b-permissions', 'b-subagents'],
+    a: 'Claude Code, agy, Codex, opencode and Gemini CLI all run in chat tabs, and every one takes the same / commands: /model, /effort, /usage, /plan, /mode, /new, /clear and /compact. Claude, Codex, opencode and Gemini can each have more than one login, switched from the usage popover.',
+    rests: ['b-providers', 'b-shared-commands', 'b-accounts'],
   },
   {
     q: 'How do I run several Claude Code sessions at once on a Mac?',
     a: 'Give each one its own workspace, tab or split pane (⌘D). The sidebar shows every session’s status, native macOS banners tell you when one finishes or asks something, and ⇧⌘U jumps to whoever has waited longest for you.',
     rests: ['c-splits', 'c-sidebar', 'a-live-status', 'a-native-banners', 'a-wait-jump'],
+  },
+  {
+    q: 'Does an agent tab I’m not using spend my AI usage?',
+    a: 'A finished agent tab sends nothing: a model, effort or mode you pick waits for your next message. After 5 quiet minutes fuxx stops the agent and the tab reads Idle; your next message picks the same conversation back up. Settings → Agents lists the sessions fuxx started, to resume or delete.',
+    rests: ['b-idle', 'b-sessions'],
   },
   {
     q: 'Can I answer an agent’s questions without hunting for its tab?',
