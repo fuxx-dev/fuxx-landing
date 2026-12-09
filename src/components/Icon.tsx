@@ -2,7 +2,7 @@ import {
   Activity, Archive, ArrowRight, BookOpen, Bell, Bot, Check, ChevronDown, ChevronRight, ClipboardCopy, Coffee, Copy,
   CornerDownLeft, Download, ExternalLink, FileCode, FileDiff, FolderGit2, Globe, Hand, Keyboard, Layers,
   LayoutGrid, LayoutPanelLeft, ListChecks, Menu, MessageSquareText, MessagesSquare, MousePointerClick, Network, Palette,
-  Pencil, Puzzle, RefreshCw, Rows3, Server, Settings, ShieldCheck, SquareTerminal, Star, Tag, Terminal, TextCursor,
+  Pencil, Puzzle, RefreshCw, Rows3, Server, Settings, ShieldCheck, Snowflake, SquareTerminal, Star, Tag, Terminal, TextCursor,
   Undo2,
 } from 'lucide-react'
 
@@ -46,6 +46,7 @@ export const ICONS = {
   server: Server,
   settings: Settings,
   shieldCheck: ShieldCheck,
+  snowflake: Snowflake,
   squareTerminal: SquareTerminal,
   star: Star,
   tag: Tag,

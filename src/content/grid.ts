@@ -23,6 +23,7 @@ export const grid: Card[] = [
   { id: 'shell-cards', title: 'Shell tabs as cards', icon: 'rows3', capabilities: ['h-shell-cards'], visual: { shot: 'shell-cards' } },
   { id: 'blocks', title: 'Command blocks', icon: 'layers', capabilities: ['h-command-blocks'], visual: { shot: 'command-blocks' } },
   { id: 'terminal', title: 'A real terminal', icon: 'terminal', capabilities: ['h-gpu-terminal'] },
+  { id: 'festive', title: 'Snow, in season', icon: 'snowflake', capabilities: ['j-festive'], visual: { shot: 'festive' } },
   { id: 'cursor', title: 'A cursor with personality', icon: 'textCursor', capabilities: ['h-cursor'], visual: { demo: 'cursor' } },
   { id: 'sounds', title: 'Key sounds', icon: 'keyboard', capabilities: ['h-sounds'], visual: { demo: 'sounds' } },
   { id: 'updates', title: 'Updates itself', icon: 'refreshCw', capabilities: ['j-updates'], visual: { shot: 'update' } },

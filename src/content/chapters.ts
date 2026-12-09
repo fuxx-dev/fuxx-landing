@@ -33,8 +33,8 @@ export const chapters: Chapter[] = [
     icon: 'activity',
     title: 'Shows its work',
     lede: 'No more scrolling a wall of tool calls. Every step shows which files it read, searched and changed, and whether its checks actually passed.',
-    capabilities: ['k-tracks', 'k-rows', 'k-checks', 'k-planned', 'k-ledger', 'k-shells'],
-    visual: { shots: ['tracks', 'steps', 'ledger', 'shells'] },
+    capabilities: ['k-tracks', 'k-rows', 'k-checks', 'k-planned', 'k-ledger', 'k-done-card', 'k-shells'],
+    visual: { shots: ['tracks', 'steps', 'ledger', 'done-card', 'shells'] },
   },
   {
     id: 'subagents',

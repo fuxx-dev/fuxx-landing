@@ -7,7 +7,7 @@
   "idle": {
     "width": 720,
     "height": 450,
-    "alt": "A quiet Claude tab reading Idle, in the tab and on its sidebar row"
+    "alt": "A quiet Claude tab: its last turn ended Done, and the status bar reads Idle"
   },
   "accounts": {
     "width": 720,
@@ -147,6 +147,11 @@
     "height": 470,
     "alt": "The status row’s “4 changed” chip opened: the four changed files under src with their line counts, the checks chip beside it"
   },
+  "done-card": {
+    "width": 720,
+    "height": 152,
+    "alt": "A finished turn’s Done card opened: “Done · 4 files changed +6 −4 · checks passed”, a row per changed file with its line counts, and Review"
+  },
   "shells": {
     "width": 720,
     "height": 420,
@@ -179,7 +184,7 @@
   },
   "rewind": {
     "width": 720,
-    "height": 273,
+    "height": 301,
     "alt": "Copy, Rewind and Fork buttons beside each message you sent, and a stopped reply offering “Rewind to edit your message”"
   },
   "fork": {
@@ -216,5 +221,10 @@
     "width": 1200,
     "height": 760,
     "alt": "Allowed: web’s Claude runs the tests and all three workspaces are working again"
+  },
+  "festive": {
+    "width": 360,
+    "height": 465,
+    "alt": "Snow falling behind a Claude tab’s chat, behind the messages and the box, piling into a bank along the bottom"
   }
 }

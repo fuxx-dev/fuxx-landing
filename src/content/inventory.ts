@@ -1,4 +1,4 @@
-// The user-facing capabilities of fuxx v0.14.0 worth a visitor's time (the spec's inventory, one entry each; sources:
+// The user-facing capabilities of fuxx v0.14.3 worth a visitor's time (the spec's inventory, one entry each; sources:
 // fuxx-cli's progress log and notes 93 and 96–100). Table stakes every terminal or chat app has are left out.
 // The page may claim nothing beyond this list; tests/coverage.test.ts checks every entry is shown.
 export type Group = 'A' | 'B' | 'C' | 'D' | 'E' | 'F' | 'G' | 'H' | 'I' | 'J' | 'K' | 'L'
@@ -76,6 +76,7 @@ export const inventory: Capability[] = [
   { id: 'k-planned', group: 'K', text: 'A failure the agent planned (“red first”) says “red, as planned”. A real one stays under its step until the same check passes.' },
   { id: 'k-ledger', group: 'K', text: 'The turn so far, in one row over the box: “Cultivating… · Running tests 0:14”, with “4 changed” and the checks as chips on its right. Click one for the files by folder, A/M/D, +/− and diffs (any outside the project apart, uncounted), or the checks.' },
   { id: 'k-shells', group: 'K', text: 'Claude’s background shells (a dev server, a long build) get a 1/3 tab beside the plan’s: each shell’s status, running time and last output line, with a stop button. Click one to follow its output.' },
+  { id: 'k-done-card', group: 'K', text: 'A finished turn ends with a Done card in the chat: “Done · 4 files changed +6 −4 · checks passed”, folded to one line. Open it for a row per changed file (a click opens its diff) and Review, which opens Changes.' },
   // L. Subagents
   { id: 'b-subagents', group: 'L', text: 'Subagents get a robot 1/2 tab in the box’s corner, just a green robot once all are done. It lists the ones that need you first, then running, then done. Click one and the chat becomes that subagent’s live conversation; ←\u00a0Main takes you back.', keys: '⌥⌘[ / ⌥⌘]' },
   { id: 'l-rows', group: 'L', text: 'In the main chat a subagent’s row wears a robot and says what it’s doing: “Running Read · 0:12”, “Needs input”, “14 steps · 2:10”.' },
@@ -89,6 +90,7 @@ export const inventory: Capability[] = [
   { id: 'j-updates', group: 'J', text: 'Updates itself: one click on Update Available.' },
   { id: 'j-plugins', group: 'J', text: 'Plugins from a GitHub link: share themes or bring zsh helper programs.' },
   { id: 'j-plugin-settings', group: 'J', text: 'Plugins can declare their own settings: switches and numbers in Settings → Plugins.' },
+  { id: 'j-festive', group: 'J', text: 'From December 1 to January 6, snow falls behind every agent tab’s chat, never over it, and piles up along the bottom. It moves only while fuxx is in front; Settings → Appearance → Festive turns it off.' },
 ]
 
 export const byId = new Map(inventory.map((c) => [c.id, c]))
