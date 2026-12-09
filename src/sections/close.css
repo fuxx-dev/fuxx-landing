@@ -11,6 +11,10 @@
 .close__steps b { color: var(--fg); font-weight: 600; }
 .close__crumb { color: var(--faint); }
 .close__after { color: var(--faint); font-size: var(--step--1); }
+/* The support line: quiet text, the link in green with its cup. */
+.close__support { margin-top: var(--space-6); color: var(--dim); font-size: var(--step--1); }
+.close__support a { display: inline-flex; align-items: center; gap: var(--space-1); color: var(--green); font-weight: 600; text-decoration: none; }
+.close__support a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .foot { border-top: 1px solid var(--line); }
 .foot__inner { display: flex; flex-wrap: wrap; gap: var(--space-3) var(--space-5); align-items: center; padding: var(--space-6) 0; font-size: var(--step--1); color: var(--faint); }
 .foot__mark { color: var(--green); font-size: 1.1em; }

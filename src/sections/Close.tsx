@@ -4,6 +4,7 @@ import { REPO_URL, StarButton } from '../components/StarButton'
 import { Icon, type IconName } from '../components/Icon'
 import { LogoMark } from '../components/LogoMark'
 import { InstallLine } from '../components/InstallLine'
+import { SUPPORT_URL } from '../content/site'
 import { gsap, useGSAP } from '../lib/gsap'
 import { prefersReducedMotion } from '../lib/motion'
 import { useRevealTitles } from '../lib/reveal'
@@ -51,6 +52,14 @@ export function Close() {
           <Step n={3} icon="shieldCheck">System Settings <Crumb /> Privacy &amp; Security <Crumb /> <b>Open Anyway</b>. Only once per Mac.</Step>
         </ol>
         <p className="close__after">After that it updates itself.</p>
+        <p className="close__support">
+          fuxx is free. If it makes your day a little better,{' '}
+          <a href={SUPPORT_URL}>
+            <Icon name="coffee" size={15} />
+            buy me a coffee
+          </a>
+          .
+        </p>
       </section>
   )
 }
@@ -79,6 +88,7 @@ const LINKS: { href: string; label: string; icon: IconName }[] = [
   { href: REPO_URL, label: 'GitHub', icon: 'folderGit2' },
   { href: `${REPO_URL}/releases`, label: 'Releases', icon: 'tag' },
   { href: 'https://github.com/fuxx-dev/fuxx-sunset-themes', label: 'Plugin samples', icon: 'puzzle' },
+  { href: SUPPORT_URL, label: 'Buy me a coffee', icon: 'coffee' },
 ]
 
 export function Footer() {

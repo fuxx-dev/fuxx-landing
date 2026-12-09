@@ -1,5 +1,5 @@
 import {
-  Activity, Archive, ArrowRight, BookOpen, Bell, Bot, Check, ChevronDown, ChevronRight, ClipboardCopy, Copy,
+  Activity, Archive, ArrowRight, BookOpen, Bell, Bot, Check, ChevronDown, ChevronRight, ClipboardCopy, Coffee, Copy,
   CornerDownLeft, Download, ExternalLink, FileCode, FileDiff, FolderGit2, Globe, Hand, Keyboard, Layers,
   LayoutGrid, LayoutPanelLeft, ListChecks, Menu, MessageSquareText, MessagesSquare, MousePointerClick, Network, Palette,
   Pencil, Puzzle, RefreshCw, Rows3, Server, Settings, ShieldCheck, SquareTerminal, Star, Tag, Terminal, TextCursor,
@@ -18,6 +18,7 @@ export const ICONS = {
   chevronDown: ChevronDown,
   chevronRight: ChevronRight,
   clipboardCopy: ClipboardCopy,
+  coffee: Coffee,
   copy: Copy,
   cornerDownLeft: CornerDownLeft,
   download: Download,
