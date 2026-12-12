@@ -7,7 +7,7 @@ test('shows both sample plugins, fuxx-completes as released, and a conf snippet'
   expect(container.textContent).toContain('fuxx-dev/fuxx-hello-helper')
   const completes = screen.getByRole('heading', { name: /fuxx-completes/ }).closest('article')!
   expect(completes.textContent).not.toMatch(/coming soon/i)
-  expect(completes.textContent).toContain('v0.1.0')
+  expect(completes.textContent).toContain('v0.1.2')
   expect(completes.textContent).toContain('Copy link')
   expect(completes.textContent).toContain('brew install fuxx-dev/tap/fuxx-completes')
   expect(container.textContent).toContain('format      = 1')

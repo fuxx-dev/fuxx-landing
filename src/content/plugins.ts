@@ -17,7 +17,7 @@ export const plugins = {
   ],
   completes: {
     repo: 'fuxx-dev/fuxx-completes',
-    version: 'v0.1.0',
+    version: 'v0.1.2',
     blurb:
       'Grey ghost-text suggestions from what you ran here before and your project’s own commands, a numbered list when you pause, and the likely fix after a failed command. Secrets and destructive commands stay out. Nothing ever runs for you.',
     brew: 'brew install fuxx-dev/tap/fuxx-completes',
