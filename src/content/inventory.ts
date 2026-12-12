@@ -1,4 +1,4 @@
-// The user-facing capabilities of fuxx v0.14.3 worth a visitor's time (the spec's inventory, one entry each; sources:
+// The user-facing capabilities of fuxx v0.14.6 worth a visitor's time (the spec's inventory, one entry each; sources:
 // fuxx-cli's progress log and notes 93 and 96–100). Table stakes every terminal or chat app has are left out.
 // The page may claim nothing beyond this list; tests/coverage.test.ts checks every entry is shown.
 export type Group = 'A' | 'B' | 'C' | 'D' | 'E' | 'F' | 'G' | 'H' | 'I' | 'J' | 'K' | 'L'
@@ -71,15 +71,15 @@ export const inventory: Capability[] = [
   { id: 'h-sounds', group: 'H', text: 'Key sounds for Enter and Ctrl+C, plus a banner sound. Click-clack.' },
   // K. Agent activity
   { id: 'k-tracks', group: 'K', text: 'A busy step draws as tracks: an icon tile per call per file (read, search, edit, command, test) under phase bands (Looking around, Ran, Changing, Checking), a summary like “edited · +2 −1”. Hover a column to name it. Once the step is done, it folds to its one-line header until you open it.' },
-  { id: 'k-rows', group: 'K', text: 'Smaller steps read as plain rows: the agent’s own words, the command as a dim trace, and chips like “2 passed” or “build failed · E0425”. Once done, a run of them folds to one line (“2 actions · 1 subagent”) until you open it. A whole turn folds too: one line, “Worked for 5m 41s · 9 steps”, over the agent’s last message, and while it works, “Working for 2m · 4 steps” over the step it is on.' },
+  { id: 'k-rows', group: 'K', text: 'Smaller steps read as plain rows: the agent’s own words, the command as a dim trace, and chips like “2 passed” or “build failed · E0425”. Once done, a run of them folds to one line (“2 actions · 1 subagent”) until you open it. A whole turn folds too: one line, “Worked for 5m 41s · 9 steps”, between the agent’s first answer and its last words, and while it works, “Working for 2m · 4 steps” over the step it is on.' },
   { id: 'k-checks', group: 'K', text: 'Honest checks: cargo, pytest, jest, vitest and go test are read from their output, so a failing cargo test | tail is never green.' },
   { id: 'k-planned', group: 'K', text: 'A failure the agent planned (“red first”) says “red, as planned”. A real one stays under its step until the same check passes.' },
-  { id: 'k-ledger', group: 'K', text: 'The turn so far, in one row over the box: “Cultivating… · Running tests 0:14”, with “4 changed” and the checks as chips on its right. Click one for the files by folder, A/M/D, +/− and diffs (any outside the project apart, uncounted), or the checks.' },
+  { id: 'k-ledger', group: 'K', text: 'The turn so far, in one row over the box: “Cultivating… · Running tests 14s”, with “4 changed” and the checks as chips on its right. Click one for the files by folder, A/M/D, +/− and diffs (any outside the project apart, uncounted), or the checks.' },
   { id: 'k-shells', group: 'K', text: 'Claude’s background shells (a dev server, a long build) get a 1/3 tab beside the plan’s: each shell’s status, running time and last output line, with a stop button. Click one to follow its output.' },
   { id: 'k-done-card', group: 'K', text: 'A finished turn ends with a Done card in the chat: “Done · 4 files changed +6 −4 · checks passed”, folded to one line. Open it for a row per changed file (a click opens its diff) and Review, which opens Changes.' },
   // L. Subagents
   { id: 'b-subagents', group: 'L', text: 'Subagents get a robot 1/2 tab in the box’s corner, just a green robot once all are done. It lists the ones that need you first, then running, then done. Click one and the chat becomes that subagent’s live conversation; ←\u00a0Main takes you back.', keys: '⌥⌘[ / ⌥⌘]' },
-  { id: 'l-rows', group: 'L', text: 'In the main chat a subagent’s row wears a robot and says what it’s doing: “Running Read · 0:12”, “Needs input”, “14 steps · 2:10”.' },
+  { id: 'l-rows', group: 'L', text: 'In the main chat a subagent’s row wears a robot and says what it’s doing: “Running Read · 12s”, “Needs input”, “14 steps · 2m 10s”.' },
   { id: 'l-orchestrating', group: 'L', text: 'The tab reads “Orchestrating…” while only subagents are working.' },
   { id: 'l-relay', group: 'L', text: 'Message a Claude subagent running in the background, right from its view. Main passes your words on, and the view tells you when they’re delivered.' },
   { id: 'l-closing', group: 'L', text: 'A finished subagent can’t be messaged by mistake: its box becomes Back to Main, or Ask Main about it.' },

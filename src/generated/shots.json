@@ -160,7 +160,7 @@
   "lanes-row": {
     "width": 720,
     "height": 175,
-    "alt": "In the main chat the Explore subagent’s row wears a robot and reads “Running Read · 0:12”"
+    "alt": "In the main chat the Explore subagent’s row wears a robot and reads “Running Read · 12s”"
   },
   "lanes-relay": {
     "width": 720,
@@ -170,7 +170,7 @@
   "lanes-closing": {
     "width": 720,
     "height": 108,
-    "alt": "A finished subagent’s box: “Explore finished in 1:33”, with Ask Main about it and Back to Main"
+    "alt": "A finished subagent’s box: “Explore finished in 1m 33s”, with Ask Main about it and Back to Main"
   },
   "question": {
     "width": 720,
