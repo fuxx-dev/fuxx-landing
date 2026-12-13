@@ -1,0 +1,16 @@
+{
+  // fuxx's usage ping (M11bg): its own Worker beside the site, on telemetry.fuxx.fitzfitz.site.
+  "$schema": "../../node_modules/wrangler/config-schema.json",
+  "name": "fuxx-usage-ping",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-17",
+  "routes": [{ "pattern": "telemetry.fuxx.fitzfitz.site", "custom_domain": true }],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "fuxx-usage",
+      "database_id": "<filled at deploy>",
+      "migrations_dir": "migrations"
+    }
+  ]
+}

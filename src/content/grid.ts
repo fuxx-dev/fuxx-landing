@@ -26,5 +26,5 @@ export const grid: Card[] = [
   { id: 'festive', title: 'Snow, in season', icon: 'snowflake', capabilities: ['j-festive'], visual: { shot: 'festive' } },
   { id: 'cursor', title: 'A cursor with personality', icon: 'textCursor', capabilities: ['h-cursor'], visual: { demo: 'cursor' } },
   { id: 'sounds', title: 'Key sounds', icon: 'keyboard', capabilities: ['h-sounds'], visual: { demo: 'sounds' } },
-  { id: 'updates', title: 'Updates itself', icon: 'refreshCw', capabilities: ['j-updates'], visual: { shot: 'update' } },
+  { id: 'updates', title: 'Updates itself', icon: 'refreshCw', capabilities: ['j-updates', 'j-usage-ping'], visual: { shot: 'update' } },
 ]

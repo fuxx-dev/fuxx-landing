@@ -52,4 +52,9 @@ export const faq: Faq[] = [
     code: INSTALL_COMMAND,
     rests: ['j-updates'],
   },
+  {
+    q: 'Does fuxx collect data?',
+    a: 'Only one anonymous ping a day, so we know how many people use fuxx. It carries a random ID made on your Mac, the fuxx version, the macOS version and the days fuxx was open; nothing about your files, commands, agents or you, and no IP address is stored. Settings → General → Usage ping shows the exact data of the next ping and turns it off.',
+    rests: ['j-usage-ping'],
+  },
 ]

@@ -88,6 +88,7 @@ export const inventory: Capability[] = [
   { id: 'i-mcp', group: 'I', text: 'fuxx mcp: let your agents drive fuxx.' },
   // J. Settings, plugins, onboarding, updates
   { id: 'j-updates', group: 'J', text: 'Updates itself: one click on Update Available.' },
+  { id: 'j-usage-ping', group: 'J', text: 'Counts installs with one anonymous daily ping you can see and turn off.' },
   { id: 'j-plugins', group: 'J', text: 'Plugins from a GitHub link: share themes or bring zsh helper programs.' },
   { id: 'j-plugin-settings', group: 'J', text: 'Plugins can declare their own settings: switches and numbers in Settings → Plugins.' },
   { id: 'j-festive', group: 'J', text: 'From December 1 to January 6, snow falls behind every agent tab’s chat, never over it, and piles up along the bottom. It moves only while fuxx is in front; Settings → Appearance → Festive turns it off.' },
