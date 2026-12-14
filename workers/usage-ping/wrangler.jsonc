@@ -9,7 +9,7 @@
     {
       "binding": "DB",
       "database_name": "fuxx-usage",
-      "database_id": "<filled at deploy>",
+      "database_id": "538baf4d-be1d-4b66-b39f-2620ad7e08ed",
       "migrations_dir": "migrations"
     }
   ]
