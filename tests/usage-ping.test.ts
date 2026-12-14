@@ -2,19 +2,20 @@
 import { handle, type Db } from '../workers/usage-ping/src/handle'
 import type { Ping } from '../workers/usage-ping/src/validate'
 import { validate } from '../workers/usage-ping/src/validate'
+import { readFileSync } from 'node:fs'
 
 const NOW = Date.UTC(2026, 11, 10, 12) // 2026-12-10, noon UTC
 const ID = '7f'.repeat(16)
 const good = { id: ID, app: '0.14.6', macos: '26.5', days: ['2026-12-09', '2026-12-10'] }
 
-type Saved = { ping: Ping; days: string[]; nowIso: string }
+type Saved = { ping: Ping; days: string[]; seen: string }
 
 function fakeDb(fails = false) {
   const saved: Saved[] = []
   const db: Db = {
-    async save(ping, days, nowIso) {
+    async save(ping, days, seen) {
       if (fails) throw new Error('D1 is down')
-      saved.push({ ping, days, nowIso })
+      saved.push({ ping, days, seen })
     },
   }
   return { db, saved }
@@ -34,7 +35,7 @@ test('a valid body saves and answers the saved days', async () => {
   expect(res.status).toBe(200)
   expect(await res.json()).toEqual({ saved: ['2026-12-09', '2026-12-10'] })
   expect(saved).toEqual([
-    { ping: { id: ID, app: '0.14.6', macos: '26.5' }, days: ['2026-12-09', '2026-12-10'], nowIso: '2026-12-10T12:00:00.000Z' },
+    { ping: { id: ID, app: '0.14.6', macos: '26.5' }, days: ['2026-12-09', '2026-12-10'], seen: '2026-12-10' },
   ])
 })
 
@@ -112,4 +113,27 @@ test('the IP and user agent are never saved', async () => {
 test('a day sent twice is saved once', () => {
   const v = validate({ ...good, days: ['2026-12-10', '2026-12-10'] }, NOW)
   expect(v.ok && v.days).toEqual(['2026-12-10'])
+})
+
+// Review M4: the server keeps the day it heard from a machine, never the time (which would say when fuxx starts).
+test('a machine is stored with the day only', async () => {
+  const { db, saved } = fakeDb()
+  await handle(post(good), db, NOW)
+  expect(saved[0].seen).toMatch(/^\d{4}-\d{2}-\d{2}$/)
+})
+
+// Review M6: a body declared too big is refused before it is read.
+test('a body declared too big is refused unread', async () => {
+  const { db, saved } = fakeDb()
+  const req = post(good, { 'Content-Length': '5000' })
+  expect((await handle(req, db, NOW)).status).toBe(400)
+  expect(req.bodyUsed).toBe(false)
+  expect(saved).toEqual([])
+})
+
+// Review M5: "no IP address is stored" holds in the config too: the Worker's request logs stay off.
+test('the Worker keeps no request logs', () => {
+  const text = readFileSync('workers/usage-ping/wrangler.jsonc', 'utf8')
+  const config = JSON.parse(text.replace(/^\s*\/\/.*$/gm, ''))
+  expect(config.observability).toEqual({ enabled: false, logs: { enabled: false } })
 })

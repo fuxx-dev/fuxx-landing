@@ -4,6 +4,8 @@
   "name": "fuxx-usage-ping",
   "main": "src/index.ts",
   "compatibility_date": "2026-11-17",
+  // No request logs (new Workers keep them by default): "no IP address is stored" holds here too.
+  "observability": { "enabled": false, "logs": { "enabled": false } },
   "routes": [{ "pattern": "telemetry.fuxx.fitzfitz.site", "custom_domain": true }],
   "d1_databases": [
     {
