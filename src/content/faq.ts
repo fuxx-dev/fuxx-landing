@@ -53,6 +53,11 @@ export const faq: Faq[] = [
     rests: ['j-updates'],
   },
   {
+    q: 'Can I reach my agents from my phone?',
+    a: 'Yes, through Telegram. Make a bot with @BotFather and a private group with Topics on, then pair it in Settings → Remote. Type /flying-fuxx in an agent tab and it gets its own topic: you message the agent from there, and its final answers and the decisions it needs (permissions, questions, plans) come to your phone. Nothing goes through a fuxx server, and only you, in that one group, can reach the tabs you turned on.',
+    rests: ['b-flying'],
+  },
+  {
     q: 'Does fuxx collect data?',
     a: 'Only one anonymous ping a day, so we know how many people use fuxx. It carries a random ID made on your Mac, the fuxx version, the macOS version and the days fuxx was open; nothing about your files, commands, agents or you, and no IP address is stored. Settings → General → Usage ping shows the exact data of the next ping and turns it off.',
     rests: ['j-usage-ping'],

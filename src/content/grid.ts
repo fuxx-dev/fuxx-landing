@@ -12,6 +12,7 @@ export type Card = {
 /** Everything the story chapters don't cover (groups E, F, G, H, J, and the agent tab's details). */
 export const grid: Card[] = [
   { id: 'plan-live', title: 'Plan Mode, live', icon: 'listChecks', capabilities: [], visual: { demo: 'plan' } },
+  { id: 'flying', title: 'Agents on your phone', icon: 'messagesSquare', capabilities: ['b-flying'] },
   { id: 'agent-box', title: 'The agent box', icon: 'messageSquareText', capabilities: ['b-agent-box', 'b-attach-commands', 'b-suggestions', 'b-file-pills'], visual: { shot: 'suggestion' } },
   { id: 'agent-extras', title: 'Agent tabs, the small stuff', icon: 'clipboardCopy', capabilities: ['b-top-bar', 'b-latest-prompt', 'b-take-back', 'b-drag-block'] },
   { id: 'browser', title: 'A browser in a pane', icon: 'globe', capabilities: ['f-browser-tabs', 'f-links', 'f-auto-open', 'f-agent-browser'], visual: { shot: 'browser' } },

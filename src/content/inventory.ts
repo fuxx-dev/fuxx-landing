@@ -1,4 +1,4 @@
-// The user-facing capabilities of fuxx v0.14.6 worth a visitor's time (the spec's inventory, one entry each; sources:
+// The user-facing capabilities of fuxx v0.16.0 worth a visitor's time (the spec's inventory, one entry each; sources:
 // fuxx-cli's progress log and notes 93 and 96–100). Table stakes every terminal or chat app has are left out.
 // The page may claim nothing beyond this list; tests/coverage.test.ts checks every entry is shown.
 export type Group = 'A' | 'B' | 'C' | 'D' | 'E' | 'F' | 'G' | 'H' | 'I' | 'J' | 'K' | 'L'
@@ -17,7 +17,7 @@ export const inventory: Capability[] = [
   { id: 'a-wait-jump', group: 'A', text: 'Jump to whoever has waited longest for you. Again for the next one.', keys: '⇧⌘U' },
   // B. Agent tabs & chat
   { id: 'b-providers', group: 'B', text: 'Chat tabs for Claude Code, agy, Codex, opencode and Gemini CLI; ⇧Tab changes the mode. From the + menu, Codex, opencode and Gemini also run as their own CLI in a terminal tab.', keys: '⇧Tab' },
-  { id: 'b-shared-commands', group: 'B', text: 'The same / commands in every agent tab: /model, /effort, /usage, /plan, /mode, /new, /clear and /compact, each shown where the agent can do it, above the agent’s own commands and skills.', keys: '/' },
+  { id: 'b-shared-commands', group: 'B', text: 'The same / commands in every agent tab: /model, /effort, /usage, /plan, /mode, /new, /clear and /compact, each shown where the agent can do it, above the agent’s own commands and skills, and /flying-fuxx.', keys: '/' },
   { id: 'b-accounts', group: 'B', text: 'More than one login for Claude, Codex, opencode and Gemini: Add account runs the agent’s own sign-in, a subscription or API billing, and the usage popover switches between them. A tab that hits a login error offers Log in, then sends your message.' },
   { id: 'b-sessions', group: 'B', text: 'Settings → Agents lists the sessions fuxx’s agent tabs started, per agent and project, with their size: Resume one, tick and Delete, Clean an agent’s at once, or have them deleted after 30 or 90 days.' },
   { id: 'b-idle', group: 'B', text: 'A finished agent tab sends nothing: a model, effort or mode you pick waits for your next message. After 5 quiet minutes the agent stops and the tab reads Idle; your next message picks the same conversation back up.' },
@@ -35,6 +35,7 @@ export const inventory: Capability[] = [
   { id: 'b-take-back', group: 'B', text: '× takes back a message Claude hasn’t read yet.' },
   { id: 'b-plan-card', group: 'B', text: 'Plan Mode you can read: Claude’s plan arrives as a compact card, rendered and folded when long, its file one click away. Approve with edits accepted, approve into Auto mode, approve asking per edit, or keep planning with a note. Scroll away and a slim pill keeps Approve over the box; once answered, the plan is one line, and Show plan opens its file in Preview.', keys: '⏎' },
   { id: 'b-plan-progress', group: 'B', text: 'A ☰ 4/6 tab follows the agent’s own task list, live, as Claude, Codex, opencode and agy tick it: each task done, being built, or next; once all are done it’s just a green ☰. An agent that keeps no list is followed through the plan file it works from, and the tab says so: a task ticks off by the files its commits touched, and the task being built is the one whose files are changing.' },
+  { id: 'b-flying', group: 'B', text: 'Flying fuxx: reach your agent tabs from Telegram. /flying-fuxx gives a tab its own topic in a private group with a bot of your own. Type to the agent there; its final answers, permission questions, questions and plans come to your phone with buttons, and /status, /tasks, /subagents, /model and /mode answer on request. No fuxx server: the bot’s token stays in your Keychain.', keys: '/flying-fuxx' },
   { id: 'b-usage', group: 'B', text: 'Live usage in the status bar: % used and when it resets, every limit in a popover.' },
   // C. Workspaces, panes, tabs, sidebar
   { id: 'c-splits', group: 'C', text: 'Split panes from every pane’s bar, then move between them with ⌥⌘ and the arrows.', keys: '⌘D / ⇧⌘D' },
